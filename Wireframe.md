@@ -1,1 +1,1 @@
-[Imgur](https://i.imgur.com/2F3I46s.png)
+<img src="https://i.imgur.com/2F3I46s.png"/>
