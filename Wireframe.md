@@ -1,1 +1,1 @@
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/fXswLeh"><a href="//imgur.com/a/fXswLeh">wireframe</a>
+![](https://imgur.com/a/fXswLeh)
